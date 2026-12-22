@@ -1,2 +1,2 @@
 # go_recipe_test
-xx
+xxxxyyyyy
